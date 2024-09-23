@@ -19,6 +19,7 @@ This project can be applied in the following scenarios:
 This project is built using the following technologies:
 - **[Python]**: [Python is used because it is powerful for AI development]
 - **[Jupyter Notebook]**: [Jupyter is used because it is an organized way to view and execute files]
+- **[Ollama AI]**: [Ollama is a open-source AI model, this is important because it means that it won't incur costs for each prompt asked.]
 - **[Excel Spreadsheets]**: [output from the AI is given in spreadsheets because it is convenient for human interaction like editing and adding notes, which is very like happen]
 - **[Other Tools/Libraries]**: [-------------]
 
