@@ -5,9 +5,9 @@ This document outlines the key objectives, goals, and structure of the project. 
 This project aims to take the standards from [**3GPP**](https://www.3gpp.org/specifications-technologies/specifications-by-series) and use AI to generate requirements. A prototype has been developed, however in needs changes to become usable.
 
 Key Objectives:
-- [Objective 1: Accuracy of output]
-- [Objective 2: Clear and Concise output]
-- [Objective 3: Fix edge cases like erroneous input]
+- **Objective 1**: Accuracy of output
+- **Objective 2**: Clear and Concise output
+- **Objective 3**: Fix edge cases like erroneous input
 
 ## 🔍 Use Cases
 
