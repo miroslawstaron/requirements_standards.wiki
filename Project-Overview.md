@@ -1,5 +1,3 @@
-#Project Overview
-
 This document outlines the key objectives, goals, and structure of the project. It provides a high-level understanding of what this project is about and what it aims to achieve.
 
 ## 🎯 Project Objective
