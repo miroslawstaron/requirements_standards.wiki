@@ -26,6 +26,8 @@ This project is built using the following technologies:
 Below is an outline of the project's structure:
 - **/src**: Contains the source code, including main functionalities.
 - **/docs**: Documentation related to the project.
+- **/standards**: Standards that the requirements engineer intend to work on / develop
+- **/output**: The Excel spreadsheets that the AI outputs
 - **/tests**: Tests.
 - **/imgs**: Images and Diagrams that clarify how the project works, used by the wiki / Readme.md
 - **/config**: Configuration files, such as environment variables or settings.
