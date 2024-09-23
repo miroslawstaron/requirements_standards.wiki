@@ -1,0 +1,3 @@
+[**3GPP**](https://www.3gpp.org/specifications-technologies/specifications-by-series) - 3rd Generation Partnership Project. This is where we get our standards from, and is used as input for the requirements.
+
+[**Main Python File**](----TODO(when we have reorganized the repo)----) - The source code for this project is in essence a single file that prepares the AI with specific prompt engineering alongside the large standards files, which generates output. This is that file.
