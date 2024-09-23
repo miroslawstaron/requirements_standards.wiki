@@ -17,3 +17,6 @@ Below are the main sections of this wiki.
 
 - [**Roadmap**](https://github.com/miroslawstaron/requirements_standards/wiki/Roadmap)  
   Roadmap for how and when we aim to achieve goals we have laid for ourselves.
+
+- [**Important Files and Links**](https://github.com/miroslawstaron/requirements_standards/wiki/Important-Files-and-Links)
+  Certain information that is especially important to understand or navigate to.
